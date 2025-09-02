@@ -227,7 +227,7 @@
 
     const elapsedTime = document.getElementById("timer").innerText;
 
-fetch("http://localhost:3000/submit", {
+fetch("http://1411895222773874933:3000/submit", {
   method:"POST",
   headers:{"Content-Type":"application/json"},
   body: JSON.stringify({ answers: submission, time: elapsedTime })
